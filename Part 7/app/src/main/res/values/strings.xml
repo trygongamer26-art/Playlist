@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="overlay_edges">
@@ -6,8 +7,9 @@
         <item>Top</item>
         <item>Bottom</item>
     </string-array>
+
     <string name="app_name">INFLEX AI</string>
-    <string name="jarvis_title">JARVIS</string>
+    <string name="jarvis_title">INFLEX AI</string>
 
     <string name="state_idle">IDLE</string>
     <string name="state_listening">LISTENING</string>
@@ -41,9 +43,10 @@
     <string name="btn_save">Save</string>
     <string name="btn_paste">Paste from clipboard</string>
     <string name="chat_label_you">YOU</string>
-    <string name="chat_label_jarvis">JARVIS</string>
+    <string name="chat_label_jarvis">INFLEX</string>
 
-    <string name="accessibility_service_desc">Provides automation for sending WhatsApp messages and executing approved hands-free actions for JARVIS.</string>
+    <string name="accessibility_service_desc">Provides automation for sending WhatsApp messages and executing approved hands-free actions for INFLEX.</string>
+
     <string name="memory_title">MEMORY CORE</string>
     <string name="memory_subtitle">Long-Term &amp; Contextual Knowledge</string>
     <string name="search_memories">Search memories&#8230;</string>
@@ -56,4 +59,3 @@
     <string name="category_routines">Routines</string>
     <string name="category_notes">Notes</string>
 </resources>
-
